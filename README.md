@@ -54,11 +54,6 @@ python vpn_mayoi.py
 - Não é uma ferramenta de anonimato
 - Antivírus podem marcar o `.exe` (PyInstaller, sem assinatura digital)
 
-## Segurança
-
-O `.conf` tem sua chave privada. **Nunca suba esse arquivo pro Git.** Adicione ao `.gitignore`:
-
-```gitignore
 *.conf
 dist/
 build/
